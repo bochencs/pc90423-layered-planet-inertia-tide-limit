@@ -1,0 +1,3 @@
+PASS radial identities, double zero, curvature, propagation rate and affine projection
+PASS exact inertia equality, five strict density drops and terminal fraction
+PASS rational sandwich in units 10^-15 11144489733843 11238743423899

@@ -1,0 +1,15 @@
+2026-12-19T09:24:22.091214+00:00 1.14.0 2.5.5
+W positive off the double root
+center polynomial -ANP([-130163/2000000], [1, 0, -1365], QQ)
+('main', 'H', 'H*J') degree (15, 5, 2) leaves 12 depth 8
+('jump', 'H', 'H*J') degree (1, 3, 0) leaves 1 depth 0
+('main', 'H*J', 'H') degree (15, 16, 2) leaves 178 depth 15
+('jump', 'H*J', 'H') degree (1, 3, 0) leaves 3 depth 2
+('main', '-ANP([1/2], [1, 0, -1365], QQ)*H', 'H*J') degree (15, 5, 2) leaves 1 depth 0
+('jump', '-ANP([1/2], [1, 0, -1365], QQ)*H', 'H*J') degree (1, 3, 0) leaves 1 depth 0
+('main', '-ANP([1/2], [1, 0, -1365], QQ)*H*J', 'H') degree (15, 16, 2) leaves 33 depth 9
+('jump', '-ANP([1/2], [1, 0, -1365], QQ)*H*J', 'H') degree (1, 3, 0) leaves 1 depth 0
+d clipped degree (12, 0, 2) leaves 3 depth 2
+y clipped degree (12, 5, 1) leaves 1 depth 0
+both clipped degree (7, 0, 1) leaves 1 depth 0
+PASS 2026-12-19T09:24:22.249039+00:00
